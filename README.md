@@ -64,6 +64,14 @@ If you use Git, you can install the skill from a macOS or Linux terminal with th
 git clone https://github.com/Da6ka/humanize.git ~/.claude/skills/humanize
 ```
 
+## Install in Codex
+
+```sh
+git clone https://github.com/Da6ka/humanize.git ~/.agents/skills/humanize
+```
+
+In Codex, mention `$humanize` and provide a draft. [Codex skills documentation](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+
 ## Editing rules and credits
 
 The pattern catalog contains the editing rules and before-and-after examples. The test cases show how the skill handles caveats, alternatives, and objections that matter to the meaning of the draft. [Pattern catalog](patterns.md) · [Test cases](regression-tests.md)
