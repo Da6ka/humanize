@@ -1,6 +1,8 @@
 # Humanize
 
-Humanize is a Claude skill for editing emails, posts, and messages in English and Russian. It cuts jargon and stock phrases while preserving facts, quotations, and caveats. It also works with Codex.
+Humanize is an editing skill for Claude and Codex. Use it to revise emails, posts, and messages in English or Russian. It cuts jargon and stock phrases while preserving facts, quotations, and caveats.
+
+Choose your installation guide: [Codex](#install-in-codex), [Claude Code](#install-in-claude-code), or [Claude on the web](#install-in-claude-on-the-web).
 
 ## Install in Claude on the web
 
@@ -9,9 +11,9 @@ Humanize is a Claude skill for editing emails, posts, and messages in English an
 3. On Claude.ai, open **Settings > Capabilities** and turn on **Code execution and file creation**. This setting may be called **Create and edit files**.
 4. Open **Customize > Skills**, click **+**, and choose **Create skill > Upload a skill**. Upload the new ZIP and make sure `humanize` is enabled. If you use a work account and the upload option is missing, ask your administrator whether custom skills are allowed. [Claude's guide to uploading skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
-## Use Humanize in Claude
+## Use Humanize in Claude or Codex
 
-Start a new chat and type `Use the humanize skill.` In the same message, paste a draft and say what you want changed. You can try it with either prompt below.
+In a Codex chat, start your message with `$humanize`. In Claude, type `Use the humanize skill.` Paste your draft and say what you want changed. For example, ask `$humanize Shorten this email and keep the deadline and meeting time.` Then paste the email.
 
 ## Examples from real use
 
