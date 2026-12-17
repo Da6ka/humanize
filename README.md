@@ -15,6 +15,8 @@ Choose your installation guide: [Codex](#install-in-codex), [Claude Code](#insta
 
 In a Codex chat, start your message with `$humanize`. In Claude, type `Use the humanize skill.` Paste your draft and say what you want changed. For example, ask `$humanize Shorten this email and keep the deadline and meeting time.` Then paste the email.
 
+For a targeted edit, specify which part to change. Humanize leaves the rest intact. When you ask for a shorter version, it compares lengths in characters unless you specify another unit. If the required details prevent a shorter version, it reports both lengths and explains why.
+
 ## Examples from real use
 
 Both examples are adapted from real uses of the skill. Identifying details have been removed or changed.

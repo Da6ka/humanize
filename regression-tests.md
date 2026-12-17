@@ -204,3 +204,32 @@ Use these fictional inputs to review the skill’s output. Replace each `\u2014`
 - [ ] Lead with the decision to open a separate ticket. Keep the reason that several teams use the importer.
 - [ ] Remove the evaluation opener and dramatic fragments. Drop the diagnosis and count when the recipient already has them.
 - [ ] Preserve the scope of the decision and add no new facts.
+
+## Test 19: Remove one sentence from a reply
+
+**Request**
+
+The recipient wrote the checklist. Delete the sentence explaining what it covers. Keep the rest exactly as written.
+
+**Input**
+> I tried your checklist. It covers the steps for restoring a backup. One reviewer said the last step might need a screenshot. Could you take a look?
+
+**Expected**
+
+- [ ] Return “I tried your checklist. One reviewer said the last step might need a screenshot. Could you take a look?”
+- [ ] Preserve the single reviewer’s uncertainty. Do not invent a reason for writing the checklist or add an argument in place of the deleted sentence.
+
+## Test 20: Verify a shorter draft
+
+**Request**
+
+Shorten this update. Keep the example and the uncertainty about the cause.
+
+**Input**
+> We’re still looking into why some files fail to load. For example, a file with a blank first row failed to load yesterday. We haven’t yet established whether the blank row caused the failure.
+
+**Expected**
+
+- [ ] Compare character counts for the original and revised updates, including the example in both. The revision must be shorter.
+- [ ] Keep yesterday’s failed file and the blank first row. Leave the cause unresolved.
+- [ ] As a boundary check, repeat with the entire input marked as a verbatim quotation that must stay intact. Preserve the quotation and report equal counts with a brief explanation.
