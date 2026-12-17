@@ -39,12 +39,19 @@ Every sentence you keep must add something the reader did not already have, from
 1. Read the source once for meaning. Note the claims, names, numbers, dates and quotes. Preserve what the reader needs, including attribution and uncertainty. In a reply, omit background already known to the recipient if it does not affect the decision or its scope.
 2. Mark the patterns using `patterns.md`. Assess each in context using the false positives below.
 3. Write a draft. Read it aloud. Check rhythm, plain verbs (is, has), and a register that fits the writer, audience and channel.
-4. Ask two questions and treat either failure as an error:
-   - What still sounds AI-generated?
-   - Did the rewrite invent or change any fact, name, number, date, quote, ranking or claim? Did it omit anything the reader needs?
-5. Write the final version. Fix a stubborn sentence by rewriting the paragraph around its main point, not by patching one flagged phrase. Then run the dash search from house rule 1.
+4. Check what still sounds AI-generated. If a sentence resists editing, rewrite the paragraph around its main point when the requested scope allows it. Run the dash search from rule 1.
 
 Removal beats conversion. A fake objection ("I'm not saying X") is cut, not turned into "X is fine". A rejected fake alternative is cut, not softened. A formulaic saying is replaced by the specific claim it stood for only when the source states that claim; otherwise cut it.
+
+## Final check before returning a draft
+
+Read the whole draft from the recipient’s perspective, even after a small edit. Fix issues within the requested scope and check again.
+
+1. Would the writer say this to this reader in this channel? Compare the wording with the latest agreed draft and any supplied writing sample or style guide.
+2. What does each sentence give the reader? Cut background they already know unless it affects the decision or its scope.
+3. Does the source support each claim? Check names, numbers, dates, quotes and rankings. Preserve attribution and uncertainty. Avoid assigning motives or making the evidence sound stronger than it is.
+4. Can you cut anything else without losing meaning or a requested detail? For a targeted edit, leave the rest of the draft unchanged. If asked to delete a point, don’t replace it with a new argument.
+5. If asked to shorten the draft, did it get shorter? Use the requested unit or count characters by default. Compare the same portion of both versions, including any new examples in the revision. If the count didn’t drop, try again. If required content prevents a reduction, keep it and report both counts with a brief explanation.
 
 ## False positives: what not to flag
 
@@ -89,4 +96,4 @@ Contractions. Sentences starting with And, But, So. An occasional fragment. Repe
 
 ## Regression
 
-[regression-tests.md](regression-tests.md) contains sample inputs and expected outcomes. Review cases 15-18 when changing the editing rules.
+[regression-tests.md](regression-tests.md) contains sample inputs and expected outcomes. Review cases 15-20 when changing the editing rules.
